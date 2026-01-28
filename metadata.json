@@ -1,0 +1,7 @@
+{
+  "name": "Fimobu - 360° Financial Control",
+  "description": "A comprehensive personal finance application featuring 360° wealth tracking, double-entry ledger integrity, and AI-driven insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
